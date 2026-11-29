@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T11:53:30.380897+00:00",
+  "updatedAt": "2026-11-29T22:09:19.836308+00:00",
   "source": "https://www.hellenicparliament.gr/opendata/",
   "status": "partial",
   "error": "Αποτυχία ενημέρωσης: control, documents",
@@ -3611,8 +3611,8 @@
       "detail": ""
     },
     {
-      "id": "761095cc-fd76-4109-872d-5d4322017872",
-      "title": "Θωμαΐς (Τζίνα) Οικονόμου",
+      "id": "01e911e3-9b89-4b12-bbbd-02409a8dcf0f",
+      "title": "Βασίλειος Οικονόμου",
       "subtitle": "Νέα Δημοκρατία",
       "date": "",
       "url": "",
@@ -3620,8 +3620,8 @@
       "detail": ""
     },
     {
-      "id": "01e911e3-9b89-4b12-bbbd-02409a8dcf0f",
-      "title": "Βασίλειος Οικονόμου",
+      "id": "761095cc-fd76-4109-872d-5d4322017872",
+      "title": "Θωμαΐς (Τζίνα) Οικονόμου",
       "subtitle": "Νέα Δημοκρατία",
       "date": "",
       "url": "",
@@ -3701,18 +3701,18 @@
       "detail": ""
     },
     {
-      "id": "378bbd4c-71a2-4a8a-94a4-fb919ef55951",
-      "title": "Μιχάλης Παπαδόπουλος",
-      "subtitle": "Νέα Δημοκρατία",
+      "id": "fb9f858c-abbe-46a9-ac2d-e5c59439e0b3",
+      "title": "Νίκος Παπαδόπουλος",
+      "subtitle": "Ελληνικός Παλμός",
       "date": "",
       "url": "",
       "source": "Vouliwatch",
       "detail": ""
     },
     {
-      "id": "fb9f858c-abbe-46a9-ac2d-e5c59439e0b3",
-      "title": "Νίκος Παπαδόπουλος",
-      "subtitle": "Ελληνικός Παλμός",
+      "id": "378bbd4c-71a2-4a8a-94a4-fb919ef55951",
+      "title": "Μιχάλης Παπαδόπουλος",
+      "subtitle": "Νέα Δημοκρατία",
       "date": "",
       "url": "",
       "source": "Vouliwatch",
@@ -31568,7 +31568,7 @@
       "name": "Kafidas / just-text",
       "url": "https://github.com/kafidas/just-text",
       "status": "fallback",
-      "updatedAt": "2026-11-29T11:53:30.380897+00:00",
+      "updatedAt": "2026-11-29T22:09:19.836308+00:00",
       "count": 121,
       "coverage": "Κατάλογος διαθέσιμων εγγραφών"
     },
@@ -31576,7 +31576,7 @@
       "name": "Vouliwatch",
       "url": "https://api.vouliwatch.gr/v1",
       "status": "ok",
-      "updatedAt": "2026-11-29T11:53:30.380897+00:00",
+      "updatedAt": "2026-11-29T22:09:19.836308+00:00",
       "count": 319,
       "coverage": "Κατάλογος διαθέσιμων εγγραφών"
     },
@@ -31584,7 +31584,7 @@
       "name": "Vouliwatch",
       "url": "https://api.vouliwatch.gr/v1",
       "status": "ok",
-      "updatedAt": "2026-11-29T11:53:30.380897+00:00",
+      "updatedAt": "2026-11-29T22:09:19.836308+00:00",
       "count": 40,
       "coverage": "Κατάλογος διαθέσιμων εγγραφών"
     },
@@ -31592,7 +31592,7 @@
       "name": "Vouliwatch",
       "url": "https://api.vouliwatch.gr/v1",
       "status": "ok",
-      "updatedAt": "2026-11-29T11:53:30.380897+00:00",
+      "updatedAt": "2026-11-29T22:09:19.836308+00:00",
       "count": 100,
       "coverage": "Κατάλογος διαθέσιμων εγγραφών"
     },
@@ -31616,7 +31616,7 @@
       "name": "Πρόγραμμα Διαύγεια",
       "url": "https://diavgeia.gov.gr/api/help",
       "status": "ok",
-      "updatedAt": "2026-11-29T11:53:30.380897+00:00",
+      "updatedAt": "2026-11-29T22:09:19.836308+00:00",
       "count": 2500,
       "coverage": "Κατάλογος διαθέσιμων εγγραφών"
     }
