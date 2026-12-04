@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T08:44:02.441644+00:00",
+  "updatedAt": "2026-12-04T17:56:09.140334+00:00",
   "source": "https://www.hellenicparliament.gr/opendata/",
   "status": "partial",
   "error": "Αποτυχία ενημέρωσης: control, documents",
@@ -14556,6 +14556,16 @@
       "subtitle": "99203020",
       "date": "2026-12-02",
       "url": "https://diavgeia.gov.gr/decision/view/Ρ9ΑΤ46ΨΖ2Ν-ΗΦ9",
+      "source": "Πρόγραμμα Διαύγεια",
+      "detail": "Β.2.2"
+    },
+    {
+      "id": "Λ2ΧΟ46ΨΖ2Ν-5ΑΨ",
+      "ada": "Λ2ΧΟ46ΨΖ2Ν-5ΑΨ",
+      "title": "Χρηματικό Ένταλμα 65647/2026",
+      "subtitle": "99203020",
+      "date": "2026-12-02",
+      "url": "https://diavgeia.gov.gr/decision/view/Λ2ΧΟ46ΨΖ2Ν-5ΑΨ",
       "source": "Πρόγραμμα Διαύγεια",
       "detail": "Β.2.2"
     },
@@ -31578,16 +31588,6 @@
       "url": "https://diavgeia.gov.gr/decision/view/Ρ8456-Τ3Τ",
       "source": "Πρόγραμμα Διαύγεια",
       "detail": "Δ.2.2"
-    },
-    {
-      "id": "90ΖΓ6-ΑΟΟ",
-      "ada": "90ΖΓ6-ΑΟΟ",
-      "title": "Αγορά υλικών για την ανακαίνιση αναβάθμιση χώρων υγιεινής της θερινής ΛΑΦΣ στην θέση ΠΟΤΟΚΑΚΙ",
-      "subtitle": "6",
-      "date": "2026-11-27",
-      "url": "https://diavgeia.gov.gr/decision/view/90ΖΓ6-ΑΟΟ",
-      "source": "Πρόγραμμα Διαύγεια",
-      "detail": "Δ.2.2"
     }
   ],
   "sources": {
@@ -31595,7 +31595,7 @@
       "name": "Kafidas / just-text",
       "url": "https://github.com/kafidas/just-text",
       "status": "fallback",
-      "updatedAt": "2026-12-04T08:44:02.441644+00:00",
+      "updatedAt": "2026-12-04T17:56:09.140334+00:00",
       "count": 121,
       "coverage": "Κατάλογος διαθέσιμων εγγραφών"
     },
@@ -31603,7 +31603,7 @@
       "name": "Vouliwatch",
       "url": "https://api.vouliwatch.gr/v1",
       "status": "ok",
-      "updatedAt": "2026-12-04T08:44:02.441644+00:00",
+      "updatedAt": "2026-12-04T17:56:09.140334+00:00",
       "count": 322,
       "coverage": "Κατάλογος διαθέσιμων εγγραφών"
     },
@@ -31611,7 +31611,7 @@
       "name": "Vouliwatch",
       "url": "https://api.vouliwatch.gr/v1",
       "status": "ok",
-      "updatedAt": "2026-12-04T08:44:02.441644+00:00",
+      "updatedAt": "2026-12-04T17:56:09.140334+00:00",
       "count": 40,
       "coverage": "Κατάλογος διαθέσιμων εγγραφών"
     },
@@ -31619,7 +31619,7 @@
       "name": "Vouliwatch",
       "url": "https://api.vouliwatch.gr/v1",
       "status": "ok",
-      "updatedAt": "2026-12-04T08:44:02.441644+00:00",
+      "updatedAt": "2026-12-04T17:56:09.140334+00:00",
       "count": 100,
       "coverage": "Κατάλογος διαθέσιμων εγγραφών"
     },
@@ -31643,7 +31643,7 @@
       "name": "Πρόγραμμα Διαύγεια",
       "url": "https://diavgeia.gov.gr/api/help",
       "status": "ok",
-      "updatedAt": "2026-12-04T08:44:02.441644+00:00",
+      "updatedAt": "2026-12-04T17:56:09.140334+00:00",
       "count": 2500,
       "coverage": "Κατάλογος διαθέσιμων εγγραφών"
     }
