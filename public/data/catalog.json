@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:06:13.505760+00:00",
+  "updatedAt": "2026-12-19T23:51:30.477248+00:00",
   "source": "https://www.hellenicparliament.gr/opendata/",
   "status": "partial",
   "error": "Αποτυχία ενημέρωσης: control, documents",
@@ -1730,18 +1730,18 @@
       "detail": ""
     },
     {
-      "id": "3f5c9cf1-5aaf-423c-af8a-6f998bd69043",
-      "title": "Μαρία Αθανασίου",
-      "subtitle": "Ελληνική Λύση",
+      "id": "145b4fd9-31fb-428c-b59d-ae301c2f51d6",
+      "title": "Χαράλαμπος Αθανασίου",
+      "subtitle": "Νέα Δημοκρατία",
       "date": "",
       "url": "",
       "source": "Vouliwatch",
       "detail": ""
     },
     {
-      "id": "145b4fd9-31fb-428c-b59d-ae301c2f51d6",
-      "title": "Χαράλαμπος Αθανασίου",
-      "subtitle": "Νέα Δημοκρατία",
+      "id": "3f5c9cf1-5aaf-423c-af8a-6f998bd69043",
+      "title": "Μαρία Αθανασίου",
+      "subtitle": "Ελληνική Λύση",
       "date": "",
       "url": "",
       "source": "Vouliwatch",
@@ -1865,18 +1865,18 @@
       "detail": ""
     },
     {
-      "id": "4a2148a9-c414-4c59-b894-d169f3e3b585",
-      "title": "Ευάγγελος Αποστολάκης",
-      "subtitle": "ΠΑΣΟΚ-Κίνημα Αλλαγής",
+      "id": "7eb31317-fdb6-4e80-8f2c-ede8d9b4fb88",
+      "title": "Γεώργιος Αποστολάκης",
+      "subtitle": "",
       "date": "",
       "url": "",
       "source": "Vouliwatch",
       "detail": ""
     },
     {
-      "id": "7eb31317-fdb6-4e80-8f2c-ede8d9b4fb88",
-      "title": "Γεώργιος Αποστολάκης",
-      "subtitle": "",
+      "id": "4a2148a9-c414-4c59-b894-d169f3e3b585",
+      "title": "Ευάγγελος Αποστολάκης",
+      "subtitle": "ΠΑΣΟΚ-Κίνημα Αλλαγής",
       "date": "",
       "url": "",
       "source": "Vouliwatch",
@@ -2513,18 +2513,18 @@
       "detail": ""
     },
     {
-      "id": "907e3a10-337c-42cb-ada0-358c3f308ed6",
-      "title": "Αθανάσιος (Νάσος) Ηλιόπουλος",
-      "subtitle": "Ανεξάρτητοι",
+      "id": "1b411cec-b683-41c2-8b54-f69bfe0d1bb4",
+      "title": "Όθων Ηλιόπουλος",
+      "subtitle": "Συνασπισμός Ριζοσπαστικής Αριστεράς",
       "date": "",
       "url": "",
       "source": "Vouliwatch",
       "detail": ""
     },
     {
-      "id": "1b411cec-b683-41c2-8b54-f69bfe0d1bb4",
-      "title": "Όθων Ηλιόπουλος",
-      "subtitle": "Συνασπισμός Ριζοσπαστικής Αριστεράς",
+      "id": "907e3a10-337c-42cb-ada0-358c3f308ed6",
+      "title": "Αθανάσιος (Νάσος) Ηλιόπουλος",
+      "subtitle": "Ανεξάρτητοι",
       "date": "",
       "url": "",
       "source": "Vouliwatch",
@@ -2918,8 +2918,8 @@
       "detail": ""
     },
     {
-      "id": "afa27db6-aabf-464e-a70e-c78f4426a5d6",
-      "title": "Α. Ιωάννης Κεφαλογιάννης",
+      "id": "fb6da1b4-576a-45a2-b868-1ba6d1dd9a37",
+      "title": "Κωνσταντίνος Κεφαλογιάννης",
       "subtitle": "Νέα Δημοκρατία",
       "date": "",
       "url": "",
@@ -2927,8 +2927,8 @@
       "detail": ""
     },
     {
-      "id": "fb6da1b4-576a-45a2-b868-1ba6d1dd9a37",
-      "title": "Κωνσταντίνος Κεφαλογιάννης",
+      "id": "afa27db6-aabf-464e-a70e-c78f4426a5d6",
+      "title": "Α. Ιωάννης Κεφαλογιάννης",
       "subtitle": "Νέα Δημοκρατία",
       "date": "",
       "url": "",
@@ -3629,8 +3629,8 @@
       "detail": ""
     },
     {
-      "id": "57c46463-94f7-4a83-bc75-334b98b68810",
-      "title": "Ιωάννης Οικονόμου",
+      "id": "01e911e3-9b89-4b12-bbbd-02409a8dcf0f",
+      "title": "Βασίλειος Οικονόμου",
       "subtitle": "Νέα Δημοκρατία",
       "date": "",
       "url": "",
@@ -3638,8 +3638,8 @@
       "detail": ""
     },
     {
-      "id": "01e911e3-9b89-4b12-bbbd-02409a8dcf0f",
-      "title": "Βασίλειος Οικονόμου",
+      "id": "57c46463-94f7-4a83-bc75-334b98b68810",
+      "title": "Ιωάννης Οικονόμου",
       "subtitle": "Νέα Δημοκρατία",
       "date": "",
       "url": "",
@@ -3809,18 +3809,18 @@
       "detail": ""
     },
     {
-      "id": "588e763e-8ad8-4824-9801-206ba7ac7869",
-      "title": "Πέτρος Παππάς",
-      "subtitle": "ΠΑΣΟΚ-Κίνημα Αλλαγής",
+      "id": "4cf91987-d403-41bc-ab59-4caca91f36d0",
+      "title": "Ιωάννης Παππάς",
+      "subtitle": "Νέα Δημοκρατία",
       "date": "",
       "url": "",
       "source": "Vouliwatch",
       "detail": ""
     },
     {
-      "id": "4cf91987-d403-41bc-ab59-4caca91f36d0",
-      "title": "Ιωάννης Παππάς",
-      "subtitle": "Νέα Δημοκρατία",
+      "id": "588e763e-8ad8-4824-9801-206ba7ac7869",
+      "title": "Πέτρος Παππάς",
+      "subtitle": "ΠΑΣΟΚ-Κίνημα Αλλαγής",
       "date": "",
       "url": "",
       "source": "Vouliwatch",
@@ -3935,8 +3935,8 @@
       "detail": ""
     },
     {
-      "id": "54f75de0-3560-4ff9-8fdc-16a3a1981396",
-      "title": "Ελένη Ράπτη",
+      "id": "3061fa03-8e8f-4a00-894f-eca73692e3c3",
+      "title": "Ζωή Ράπτη",
       "subtitle": "Νέα Δημοκρατία",
       "date": "",
       "url": "",
@@ -3944,8 +3944,8 @@
       "detail": ""
     },
     {
-      "id": "3061fa03-8e8f-4a00-894f-eca73692e3c3",
-      "title": "Ζωή Ράπτη",
+      "id": "54f75de0-3560-4ff9-8fdc-16a3a1981396",
+      "title": "Ελένη Ράπτη",
       "subtitle": "Νέα Δημοκρατία",
       "date": "",
       "url": "",
@@ -31604,7 +31604,7 @@
       "name": "Kafidas / just-text",
       "url": "https://github.com/kafidas/just-text",
       "status": "fallback",
-      "updatedAt": "2026-12-19T19:06:13.505760+00:00",
+      "updatedAt": "2026-12-19T23:51:30.477248+00:00",
       "count": 121,
       "coverage": "Κατάλογος διαθέσιμων εγγραφών"
     },
@@ -31612,7 +31612,7 @@
       "name": "Vouliwatch",
       "url": "https://api.vouliwatch.gr/v1",
       "status": "ok",
-      "updatedAt": "2026-12-19T19:06:13.505760+00:00",
+      "updatedAt": "2026-12-19T23:51:30.477248+00:00",
       "count": 323,
       "coverage": "Κατάλογος διαθέσιμων εγγραφών"
     },
@@ -31620,7 +31620,7 @@
       "name": "Vouliwatch",
       "url": "https://api.vouliwatch.gr/v1",
       "status": "ok",
-      "updatedAt": "2026-12-19T19:06:13.505760+00:00",
+      "updatedAt": "2026-12-19T23:51:30.477248+00:00",
       "count": 40,
       "coverage": "Κατάλογος διαθέσιμων εγγραφών"
     },
@@ -31628,7 +31628,7 @@
       "name": "Vouliwatch",
       "url": "https://api.vouliwatch.gr/v1",
       "status": "ok",
-      "updatedAt": "2026-12-19T19:06:13.505760+00:00",
+      "updatedAt": "2026-12-19T23:51:30.477248+00:00",
       "count": 100,
       "coverage": "Κατάλογος διαθέσιμων εγγραφών"
     },
@@ -31652,7 +31652,7 @@
       "name": "Πρόγραμμα Διαύγεια",
       "url": "https://diavgeia.gov.gr/api/help",
       "status": "ok",
-      "updatedAt": "2026-12-19T19:06:13.505760+00:00",
+      "updatedAt": "2026-12-19T23:51:30.477248+00:00",
       "count": 2500,
       "coverage": "Κατάλογος διαθέσιμων εγγραφών"
     }
