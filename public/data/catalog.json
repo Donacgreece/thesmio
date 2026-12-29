@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T10:54:44.560741+00:00",
+  "updatedAt": "2026-12-29T21:49:32.685096+00:00",
   "source": "https://www.hellenicparliament.gr/opendata/",
   "status": "partial",
   "error": "Αποτυχία ενημέρωσης: control, documents",
@@ -29119,6 +29119,16 @@
       "detail": "Β.2.2"
     },
     {
+      "id": "ΨΤ7Α46ΨΖ2Ν-ΓΜΛ",
+      "ada": "ΨΤ7Α46ΨΖ2Ν-ΓΜΛ",
+      "title": "Χρηματικό Ένταλμα 70949/2026",
+      "subtitle": "99203020",
+      "date": "2026-12-22",
+      "url": "https://diavgeia.gov.gr/decision/view/ΨΤ7Α46ΨΖ2Ν-ΓΜΛ",
+      "source": "Πρόγραμμα Διαύγεια",
+      "detail": "Β.2.2"
+    },
+    {
       "id": "9Ι4ΘΩΨΨ-Ρ0Ξ",
       "ada": "9Ι4ΘΩΨΨ-Ρ0Ξ",
       "title": "Απόφαση Δημοτικού Συμβουλίου 129/2026 περί επιχορήγησης του Πολιτιστικού Συλλόγου Μέρωνα",
@@ -31587,16 +31597,6 @@
       "url": "https://diavgeia.gov.gr/decision/view/ΕΕ71469Β7Γ-ΓΟΨ",
       "source": "Πρόγραμμα Διαύγεια",
       "detail": "Β.2.2"
-    },
-    {
-      "id": "ΕΠΦΕ469Β7Γ-ΔΘΓ",
-      "ada": "ΕΠΦΕ469Β7Γ-ΔΘΓ",
-      "title": "Χρηματικό Ένταλμα 13452/2026",
-      "subtitle": "99206917",
-      "date": "2026-12-21",
-      "url": "https://diavgeia.gov.gr/decision/view/ΕΠΦΕ469Β7Γ-ΔΘΓ",
-      "source": "Πρόγραμμα Διαύγεια",
-      "detail": "Β.2.2"
     }
   ],
   "sources": {
@@ -31604,7 +31604,7 @@
       "name": "Kafidas / just-text",
       "url": "https://github.com/kafidas/just-text",
       "status": "fallback",
-      "updatedAt": "2026-12-29T10:54:44.560741+00:00",
+      "updatedAt": "2026-12-29T21:49:32.685096+00:00",
       "count": 121,
       "coverage": "Κατάλογος διαθέσιμων εγγραφών"
     },
@@ -31612,7 +31612,7 @@
       "name": "Vouliwatch",
       "url": "https://api.vouliwatch.gr/v1",
       "status": "ok",
-      "updatedAt": "2026-12-29T10:54:44.560741+00:00",
+      "updatedAt": "2026-12-29T21:49:32.685096+00:00",
       "count": 323,
       "coverage": "Κατάλογος διαθέσιμων εγγραφών"
     },
@@ -31620,7 +31620,7 @@
       "name": "Vouliwatch",
       "url": "https://api.vouliwatch.gr/v1",
       "status": "ok",
-      "updatedAt": "2026-12-29T10:54:44.560741+00:00",
+      "updatedAt": "2026-12-29T21:49:32.685096+00:00",
       "count": 40,
       "coverage": "Κατάλογος διαθέσιμων εγγραφών"
     },
@@ -31628,7 +31628,7 @@
       "name": "Vouliwatch",
       "url": "https://api.vouliwatch.gr/v1",
       "status": "ok",
-      "updatedAt": "2026-12-29T10:54:44.560741+00:00",
+      "updatedAt": "2026-12-29T21:49:32.685096+00:00",
       "count": 100,
       "coverage": "Κατάλογος διαθέσιμων εγγραφών"
     },
@@ -31652,7 +31652,7 @@
       "name": "Πρόγραμμα Διαύγεια",
       "url": "https://diavgeia.gov.gr/api/help",
       "status": "ok",
-      "updatedAt": "2026-12-29T10:54:44.560741+00:00",
+      "updatedAt": "2026-12-29T21:49:32.685096+00:00",
       "count": 2500,
       "coverage": "Κατάλογος διαθέσιμων εγγραφών"
     }
